@@ -1,0 +1,9 @@
+{
+ "version": "0.6.0",
+ "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.6.0/Autokut-Setup-0.6.0.exe",
+ "sha256": "47c1438eb957847e5ebb597a499e1746613695cc2d81ea1d4bd672d8281b4984",
+ "size": 109621011,
+ "published": "2026-12-11T17:49:33+00:00",
+ "notes": "v0.6.0: tự cập nhật, hình chạy khi cắt, tên tác giả\n\n- Panel kiểm tra latest.json ở repo Autokut-releases: hỏi \"Cập nhật ngay / Để sau\",\n  nhãn cam + link ở Home khi để sau; chỉ cài khi chữ ký Ed25519, SHA-256 và kích\n  thước khớp; không cập nhật khi đang cắt / đồng bộ\n- CI phát hành chính thức khi gắn tag v* hoặc bấm Run workflow (publish): đẩy bộ cài\n  + latest.json đã ký sang Autokut-releases, giữ 10 bản gần nhất\n- Cắt trực tiếp: razor theo lô nhỏ và dời playhead → màn hình Program chạy theo vết cắt\n- \"by quockhanh\" ở Home, cửa sổ cập nhật; Publisher của bộ cài là quockhanh",
+ "sig": "uJDLYO7H06LliYLc7Qi2DtC5olhvdUCmwol+rxkrDixLMekNHHG7MSRAxAHr4z23TTlrX/bXwqJYlcqeRHiPAw=="
+}
