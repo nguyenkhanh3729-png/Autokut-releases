@@ -1,9 +1,9 @@
 {
- "version": "0.6.1",
- "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.6.1/Autokut-Setup-0.6.1.exe",
- "sha256": "891135ff7c77c0ee7d51e9102af117abda8bfd1cd2c18cea18bdec373e5718a9",
- "size": 109619417,
- "published": "2026-12-18T02:56:48+00:00",
- "notes": "- Âm thanh stereo giữ nguyên 1 track (có công tắc \"Tách kênh trái/phải\" nếu cần tách)\n- Sync: tạo sequence xong tự về màn hình Home",
- "sig": "9ghIbMNkCwBog82qGCjSfQT7JIlRYfv+N8tSvAdfzy8brHfccX+ZG4qqb5xs6Wx47Phnwb6TT+dNtsEwVKVvBg=="
+ "version": "0.7.0",
+ "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.7.0/Autokut-Setup-0.7.0.exe",
+ "sha256": "726c8232e549029caf398e7aa27b435270e1500e508bd3ea1bdefc4ebb54a50a",
+ "size": 140015406,
+ "published": "2026-12-23T16:18:55+00:00",
+ "notes": "Autokut Repeat: nghe lời thoại tiếng Việt ngay trên máy, tìm câu nói lại và câu vấp, cho duyệt rồi cắt.\nCó kịch bản (chữ, bảng hoặc ảnh chụp) thì ghép lời thoại và xếp theo thứ tự kịch bản.\nMở bản _CUT rồi chạy Silences hoặc Repeat: cập nhật được chính sequence đó.\nChuyển mục mượt hơn trong toàn bộ panel.",
+ "sig": "4JFlFpw702YxltZuF76ZEpQMBpE2bskEGos3RLHfqBixdI7xgWQ2hmEy/iUXcCm4ayxarltaQQW/oBLvymhbDg=="
 }
