@@ -1,9 +1,9 @@
 {
- "version": "0.7.0",
- "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.7.0/Autokut-Setup-0.7.0.exe",
- "sha256": "726c8232e549029caf398e7aa27b435270e1500e508bd3ea1bdefc4ebb54a50a",
- "size": 140015406,
- "published": "2026-12-23T16:18:55+00:00",
- "notes": "Autokut Repeat: nghe lời thoại tiếng Việt ngay trên máy, tìm câu nói lại và câu vấp, cho duyệt rồi cắt.\nCó kịch bản (chữ, bảng hoặc ảnh chụp) thì ghép lời thoại và xếp theo thứ tự kịch bản.\nMở bản _CUT rồi chạy Silences hoặc Repeat: cập nhật được chính sequence đó.\nChuyển mục mượt hơn trong toàn bộ panel.",
- "sig": "4JFlFpw702YxltZuF76ZEpQMBpE2bskEGos3RLHfqBixdI7xgWQ2hmEy/iUXcCm4ayxarltaQQW/oBLvymhbDg=="
+ "version": "0.7.1",
+ "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.7.1/Autokut-Setup-0.7.1.exe",
+ "sha256": "152609d1a910bc1d1aa1d35919f8cf7e7e7e866f1346b3a8e849d0f2c043fc27",
+ "size": 140030725,
+ "published": "2026-12-23T17:23:32+00:00",
+ "notes": "Thanh cuộn mảnh gọn hơn: vạch xám luôn hiện, tự to ra và sáng lên khi chỉ chuột vào hoặc đang kéo, bỏ chuột ra thì thu nhỏ lại.",
+ "sig": "piMJaQMqRyRucJCok5ZFivaSt0NkGsS+WwxXg4pZq1z4rCkvpvE5xaiBNVHm9+zN1O3sTO3IJmrOAHdXzasUCg=="
 }
