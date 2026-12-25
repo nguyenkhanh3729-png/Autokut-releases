@@ -1,9 +1,9 @@
 {
- "version": "0.8.3",
- "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.8.3/Autokut-Setup-0.8.3.exe",
- "sha256": "3c762f32f119f65d4ecf23ab19a7b481064d8bbf73f3f785a61c838f50dd77e8",
- "size": 140041559,
- "published": "2026-12-25T17:44:44+00:00",
- "notes": "Clip không khớp đỏ cả trong bin và timeline. Clip và âm thanh Premiere tạo thêm được gom vào bin XML.",
- "sig": "JHt8Ebll8iAf0ehM0Fa5ygh+kMjzAeK2OBYnvlWHS3rT6brZJEWHnrt3hyywQMKakUkRkZ8ngAls4claRyJKAQ=="
+ "version": "0.8.4",
+ "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.8.4/Autokut-Setup-0.8.4.exe",
+ "sha256": "ec09d15ac4c84316d6d7ca6b0fe4afe970bd1cd4f6af4d30efe4dc8f92b2aeab",
+ "size": 140056641,
+ "published": "2026-12-25T18:15:34+00:00",
+ "notes": "Clip không khớp có màu đỏ trên timeline như PluralEyes. Ghép được các cặp clip ngắn trước đây bị sót.",
+ "sig": "D82434bN96C5+NxIu/I4QitCHhQSZk7PSpnC62R32QGihFd+GI3KGD+y9cdv+/Of0VmjVVnLuqDcUqHcxxXHBg=="
 }
