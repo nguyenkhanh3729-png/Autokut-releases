@@ -1,9 +1,9 @@
 {
- "version": "0.7.2",
- "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.7.2/Autokut-Setup-0.7.2.exe",
- "sha256": "9772b817af29049f6af14d1104c4fd34505992c80bcc00b5e862947339736e66",
- "size": 140042319,
- "published": "2026-12-25T11:54:13+00:00",
- "notes": "- Sync nhiều file: các clip không còn bị chồng lên nhau\n- Clip không khớp được tô đỏ, chọn giữ đúng thứ tự file quay hoặc đẩy ra cuối\n- Sync dùng thẳng clip trong bin, không tạo thêm file thừa ở ngoài\n- Silences và Repeat kiểm tra lại từng vết cắt, báo khi sequence có clip chồng nhau",
- "sig": "vne5/ampmjWAE50ymfhwhQ8bxxfR/n/FM0Elb3f4ddfguhb5Nyoaep4p7d8LbVZxMM9eQosj7eSydmju+jOkDQ=="
+ "version": "0.8.0",
+ "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.8.0/Autokut-Setup-0.8.0.exe",
+ "sha256": "d7559004b9f3f2de4106b06beab490f30c6aad1a75d2245f8f1e41d506201f1b",
+ "size": 140046110,
+ "published": "2026-12-25T14:38:43+00:00",
+ "notes": "Smart Take trong Autokut Repeat\n- Gạt Smart Take ở bước Lời thoại: các lần quay cùng câu được gom lại, giữ clip nói tốt nhất và bỏ nguyên các clip còn lại\n- Clip không lặp và cảnh không thoại giữ nguyên\n- Bước Duyệt xếp theo nhóm, bấm “Chọn bản này” để đổi lần quay",
+ "sig": "Jep/qsTRCFSm97/6ejDMAdKe0ZjwkQs3sk9n7qJBHQ3GCVDNeA0dQw5wkQxFre0lf1cQ32Yr67NPxHeV9S8pCg=="
 }
