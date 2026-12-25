@@ -1,9 +1,9 @@
 {
- "version": "0.8.2",
- "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.8.2/Autokut-Setup-0.8.2.exe",
- "sha256": "5b48d7e286d1baa8dfbac5ccc4b078e232f2bf5b762f91a2c29382c5058291c3",
- "size": 140055943,
- "published": "2026-12-25T16:03:14+00:00",
- "notes": "- Smart Take cắt thẳng: cảnh nào trùng thoại thì giữ bản nói tốt nhất, các bản còn lại cắt luôn, không qua bước Duyệt. Vẫn xem lại danh sách được sau khi cắt\n- Sync: clip không khớp hoặc không có tiếng có màu đỏ hồng ngay trên timeline",
- "sig": "+AcSYFSJJ55K2mDJLpM3eo+2MeGVpxS6fbRR9mGM+zvKtXjYd8J9Rj9QViqsQZkUJFHIEiVSV2TqUx8L93R5BQ=="
+ "version": "0.8.3",
+ "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.8.3/Autokut-Setup-0.8.3.exe",
+ "sha256": "3c762f32f119f65d4ecf23ab19a7b481064d8bbf73f3f785a61c838f50dd77e8",
+ "size": 140041559,
+ "published": "2026-12-25T17:44:44+00:00",
+ "notes": "Clip không khớp đỏ cả trong bin và timeline. Clip và âm thanh Premiere tạo thêm được gom vào bin XML.",
+ "sig": "JHt8Ebll8iAf0ehM0Fa5ygh+kMjzAeK2OBYnvlWHS3rT6brZJEWHnrt3hyywQMKakUkRkZ8ngAls4claRyJKAQ=="
 }
