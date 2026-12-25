@@ -1,9 +1,9 @@
 {
- "version": "0.8.4",
- "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.8.4/Autokut-Setup-0.8.4.exe",
- "sha256": "ec09d15ac4c84316d6d7ca6b0fe4afe970bd1cd4f6af4d30efe4dc8f92b2aeab",
- "size": 140056641,
- "published": "2026-12-25T18:15:34+00:00",
- "notes": "Clip không khớp có màu đỏ trên timeline như PluralEyes. Ghép được các cặp clip ngắn trước đây bị sót.",
- "sig": "D82434bN96C5+NxIu/I4QitCHhQSZk7PSpnC62R32QGihFd+GI3KGD+y9cdv+/Of0VmjVVnLuqDcUqHcxxXHBg=="
+ "version": "0.8.5",
+ "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.8.5/Autokut-Setup-0.8.5.exe",
+ "sha256": "842b6bf886df73930e2649c8bea99a8c75044e8d10d47d218cd6037b7e50ef7a",
+ "size": 140065069,
+ "published": "2026-12-25T18:39:31+00:00",
+ "notes": "Clip quay dọc giữ đúng chiều dọc khi Sync, như PluralEyes.",
+ "sig": "KbgiS5gJztk9CRgSs1hzrqaoB3PWz/TbYbooZA2lDM/4y3sw36rmbWfnJ2zMtUM/oGofsA0qxFCeIUVb2RkpBA=="
 }
