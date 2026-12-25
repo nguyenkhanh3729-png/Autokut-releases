@@ -1,9 +1,9 @@
 {
- "version": "0.8.1",
- "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.8.1/Autokut-Setup-0.8.1.exe",
- "sha256": "6b3b33f4dc1bd4c41c2ae14cbe45b09e9895299d2f47b7ea505c58c81923bcb1",
- "size": 140053480,
- "published": "2026-12-25T15:03:47+00:00",
- "notes": "- Sửa lỗi Autokut Repeat báo “Cannot read properties of undefined” khi bấm Tìm câu lặp\n- Smart Take chạy được trong Premiere: gom các lần quay cùng câu, giữ clip nói tốt nhất, bỏ nguyên các clip còn lại",
- "sig": "Y+QtbxGVAMs9fuNKGF76koGAd/588Qw+EkZeIxTQ2ONzbk9TCCEjPHUl+8sni5VclRl8Fqh+Y4xWopfZ6rQGCQ=="
+ "version": "0.8.2",
+ "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.8.2/Autokut-Setup-0.8.2.exe",
+ "sha256": "5b48d7e286d1baa8dfbac5ccc4b078e232f2bf5b762f91a2c29382c5058291c3",
+ "size": 140055943,
+ "published": "2026-12-25T16:03:14+00:00",
+ "notes": "- Smart Take cắt thẳng: cảnh nào trùng thoại thì giữ bản nói tốt nhất, các bản còn lại cắt luôn, không qua bước Duyệt. Vẫn xem lại danh sách được sau khi cắt\n- Sync: clip không khớp hoặc không có tiếng có màu đỏ hồng ngay trên timeline",
+ "sig": "+AcSYFSJJ55K2mDJLpM3eo+2MeGVpxS6fbRR9mGM+zvKtXjYd8J9Rj9QViqsQZkUJFHIEiVSV2TqUx8L93R5BQ=="
 }
