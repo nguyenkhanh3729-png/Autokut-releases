@@ -1,9 +1,9 @@
 {
- "version": "0.8.0",
- "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.8.0/Autokut-Setup-0.8.0.exe",
- "sha256": "d7559004b9f3f2de4106b06beab490f30c6aad1a75d2245f8f1e41d506201f1b",
- "size": 140046110,
- "published": "2026-12-25T14:38:43+00:00",
- "notes": "Smart Take trong Autokut Repeat\n- Gạt Smart Take ở bước Lời thoại: các lần quay cùng câu được gom lại, giữ clip nói tốt nhất và bỏ nguyên các clip còn lại\n- Clip không lặp và cảnh không thoại giữ nguyên\n- Bước Duyệt xếp theo nhóm, bấm “Chọn bản này” để đổi lần quay",
- "sig": "Jep/qsTRCFSm97/6ejDMAdKe0ZjwkQs3sk9n7qJBHQ3GCVDNeA0dQw5wkQxFre0lf1cQ32Yr67NPxHeV9S8pCg=="
+ "version": "0.8.1",
+ "url": "https://github.com/nguyenkhanh3729-png/Autokut-releases/releases/download/v0.8.1/Autokut-Setup-0.8.1.exe",
+ "sha256": "6b3b33f4dc1bd4c41c2ae14cbe45b09e9895299d2f47b7ea505c58c81923bcb1",
+ "size": 140053480,
+ "published": "2026-12-25T15:03:47+00:00",
+ "notes": "- Sửa lỗi Autokut Repeat báo “Cannot read properties of undefined” khi bấm Tìm câu lặp\n- Smart Take chạy được trong Premiere: gom các lần quay cùng câu, giữ clip nói tốt nhất, bỏ nguyên các clip còn lại",
+ "sig": "Y+QtbxGVAMs9fuNKGF76koGAd/588Qw+EkZeIxTQ2ONzbk9TCCEjPHUl+8sni5VclRl8Fqh+Y4xWopfZ6rQGCQ=="
 }
